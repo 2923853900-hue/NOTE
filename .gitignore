@@ -1,8 +1,8 @@
-# Obsidian 工作区 / 机器相关的临时状态
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/cache
-.trash/
+# Obsidian 工作区 / 机器相关的临时状态（含子目录中的 vault）
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/cache/
+**/.trash/
 
 # 系统生成的临时文件
 .DS_Store

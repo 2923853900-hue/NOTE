@@ -27,8 +27,12 @@
 
 **对应知识点**：[02-谓词逻辑 · 2. 谓词公式](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/02-谓词逻辑.md#2-谓词公式)、[02-谓词逻辑 · 例4 自由变元与约束变元](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/02-谓词逻辑.md#例-4自由变元与约束变元)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：谓词公式 `∀x(P(x)→∃yQ(y))∧R(x)` 中量词 `∀x` 的辖域为（　）。  
 A. `∀x(P(x)→∃yQ(y))∧R(x)`　B. `P(x)→∃yQ(y)`　C. `(P(x)→∃yQ(y))∧R(x)`　D. `P(x)→∃yQ(y)` 和 `R(x)`
+
+</div>
 
 **答案：B**
 
@@ -52,8 +56,12 @@ A. `∀x(P(x)→∃yQ(y))∧R(x)`　B. `P(x)→∃yQ(y)`　C. `(P(x)→∃yQ(y))
 
 **对应知识点**：[05-二元关系 · 2. 关系的五大性质](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/05-二元关系.md#2-关系的五大性质核心考点)、[05-二元关系 · 套路1 判断关系性质](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/05-二元关系.md#套路-1判断关系性质)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：设 `A={1,2,3}`，`R` 为 `A` 上二元关系，关系图只有三个顶点的自环，则 `R` 具有（　）。  
 A. 自反、对称、传递　B. 反自反、反对称、传递　C. 自反、对称、反对称、传递　D. 什么性质也没有
+
+</div>
 
 **答案：C**
 
@@ -83,9 +91,13 @@ A. 自反、对称、传递　B. 反自反、反对称、传递　C. 自反、�
 
 **对应知识点**：[05-二元关系 · 1. 等价关系](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/05-二元关系.md#1-等价关系)、[05-二元关系 · 4. 基本定理](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/05-二元关系.md#4-基本定理)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：`A={a,b,c}`。要使  
 `R ∪ {<a,b>,<b,c>,<c,a>,<b,a>} ∪ I_A` 为 `A` 上的等价关系，`R` 应取（　）。  
 A. `{<c,a>,<a,c>}`　B. `{<c,b>,<b,a>}`　C. `{<c,a>,<b,a>}`　D. `{<a,c>,<c,b>}`
+
+</div>
 
 **答案：D**
 
@@ -113,7 +125,11 @@ A. `{<c,a>,<a,c>}`　B. `{<c,b>,<b,a>}`　C. `{<c,a>,<b,a>}`　D. `{<a,c>,<c,b>}
 
 **对应知识点**：[11-图论基础 · 6. 图的表示](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/11-图论基础.md#6-图的表示)、[11-图论基础 · 例4 邻接矩阵应用](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/11-图论基础.md#例-4邻接矩阵应用)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：已知无向图 `G` 的邻接矩阵为
+
+</div>
 
 ```text
 0 2 1 0
@@ -155,7 +171,11 @@ A. 4 点，6 边　B. 5 点，11 边　C. 5 点，6 边　D. 4 点，11 边
 
 **对应知识点**：[11-图论基础 · 4. 连通性](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/11-图论基础.md#4-连通性)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：下列有向图是强连通图的是（　）。
+
+</div>
 
 **答案：D**
 
@@ -180,9 +200,13 @@ A、B、C 中都存在“只能进不能出”的汇点，或存在无法到达�
 
 **对应知识点**：资料夹暂无对应文件（半群、独异点、群属于教材代数结构章节）；可参考 [00-复习总纲 · 文件索引](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/00-复习总纲与7天计划.md#四文件索引)。
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：半群、群及独异点的关系是（　）。  
 A. `{独异点}⊂{半群}⊂{群}`　B. `{群}⊂{独异点}⊂{半群}`  
 C. `{半群}⊂{群}⊂{独异点}`　D. `{独异点}⊂{群}⊂{半群}`
+
+</div>
 
 **答案：B**
 
@@ -209,8 +233,12 @@ C. `{半群}⊂{群}⊂{独异点}`　D. `{独异点}⊂{群}⊂{半群}`
 
 **对应知识点**：[01-命题逻辑 · 1. 命题与联结词](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/01-命题逻辑.md#1-命题与联结词)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：下列语句中是命题的只有（　）。  
 A. 请关闭门！　B. 正在下雨吗？　C. `3+5=7`　D. `x+3>0`
+
+</div>
 
 **答案：C**
 
@@ -236,8 +264,12 @@ C 是陈述句，虽然为假，但有确定真值，所以是命题。
 
 **对应知识点**：[01-命题逻辑 · 二、关键公式](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/01-命题逻辑.md#二关键公式等值演算必备)、[01-命题逻辑 · 套路2 等值演算证明](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/01-命题逻辑.md#套路-2等值演算证明-a--b)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：`G⇔¬(p→q)`，`H⇔p→(q→¬p)`，则 `G` 与 `H` 的关系是（　）。  
 A. `H⇒G`　B. `G⇒H`　C. `G⇔H`　D. 以上都不是
+
+</div>
 
 **答案：B**
 
@@ -265,8 +297,12 @@ A. `H⇒G`　B. `G⇒H`　C. `G⇔H`　D. 以上都不是
 
 **对应知识点**：[01-命题逻辑 · 一、核心概念](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/01-命题逻辑.md#一核心概念)、[02-谓词逻辑 · 关键公式](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/02-谓词逻辑.md#二关键公式)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：设 `G⇔∃xP(x)`，`H⇔∀xP(x)`，则 `G→H` 是（　）。  
 A. 可满足式　B. 永真式　C. 永假式　D. 前束范式
+
+</div>
 
 **答案：A**
 
@@ -297,8 +333,12 @@ A. 可满足式　B. 永真式　C. 永假式　D. 前束范式
 
 **对应知识点**：[11-图论基础 · 5. 割点与桥](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/11-图论基础.md#5-割点与桥)、[11-图论基础 · 套路4 找割点/桥](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/11-图论基础.md#套路-4找割点桥)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：如右图所示，以下说法正确的是（　）。  
 A. `{a,c}` 是点割集　B. `e` 是割点　C. `{b,d}` 是点割集　D. `a` 是割点
+
+</div>
 
 **答案：B**
 
@@ -326,11 +366,15 @@ A. `{a,c}` 是点割集　B. `e` 是割点　C. `{b,d}` 是点割集　D. `a` �
 
 **对应知识点**：资料夹暂无对应文件（左/右零元、零元属于教材代数结构章节）；可参考 [00-复习总纲 · 文件索引](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/00-复习总纲与7天计划.md#四文件索引)。
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：设 `*` 是集合 `A` 上的二元运算，下列说法正确的是（　）。  
 A. 有左零元则一定有右零元  
 B. 左右零元不一定相同  
 C. 有左右零元则一定有零元  
 D. 有零元则不一定有左右零元
+
+</div>
 
 **答案：C**
 
@@ -366,8 +410,12 @@ D 错：零元按定义就是同时满足左右零元的元素。
 
 **对应知识点**：[01-命题逻辑 · 二、关键公式](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/01-命题逻辑.md#二关键公式等值演算必备)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：`G⇔p∧(q→¬p)`，使 `G` 真值为 1 的 `p,q` 取值是（　）。  
 A. `(1,0)`　B. `(0,1)`　C. `(0,0)`　D. `(1,1)`
+
+</div>
 
 **答案：A**
 
@@ -395,7 +443,11 @@ A. `(1,0)`　B. `(0,1)`　C. `(0,0)`　D. `(1,1)`
 
 **对应知识点**：[01-命题逻辑 · 1. 命题与联结词](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/01-命题逻辑.md#1-命题与联结词)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：当且仅当 `P,Q` 的真值均为 1 时，`P↔Q` 的值为 1。（　）
+
+</div>
 
 **答案：×**
 
@@ -411,7 +463,11 @@ A. `(1,0)`　B. `(0,1)`　C. `(0,0)`　D. `(1,1)`
 
 **对应知识点**：资料夹暂无对应文件（二部图匹配与增广路径未收录于 17 个复习文件）；可结合 [11-图论基础 · 4. 连通性](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/11-图论基础.md#4-连通性) 复习图论基础。
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：二部图中，增广路径的长度一定为奇数。（　）
+
+</div>
 
 **答案：√**
 
@@ -427,7 +483,11 @@ A. `(1,0)`　B. `(0,1)`　C. `(0,0)`　D. `(1,1)`
 
 **对应知识点**：[12-欧拉图与哈密顿图 · 2. 判定定理](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/12-欧拉图与哈密顿图.md#2-判定定理必考)、[12-欧拉图与哈密顿图 · 例2 一笔画问题](file:///E:/study/Xerox.Tyrant/离散数学/期末复习/12-欧拉图与哈密顿图.md#例-2一笔画问题)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：无向图 `G` 能够一笔画出的充要条件是 `G` 的度数为奇数的结点个数为 0 或为 2。（　）
+
+</div>
 
 **答案：×**
 
@@ -449,7 +509,11 @@ A. `(1,0)`　B. `(0,1)`　C. `(0,0)`　D. `(1,1)`
 
 **对应知识点**：[02-谓词逻辑 · 二、关键公式](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/02-谓词逻辑.md#二关键公式>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：`∃x(A(x)→B) ⇔ ∃xA(x)→B`（`B` 中不含 `x`)。（　）
+
+</div>
 
 **答案：√**
 
@@ -468,7 +532,11 @@ A. `(1,0)`　B. `(0,1)`　C. `(0,0)`　D. `(1,1)`
 
 **对应知识点**：[04-集合论 · 套路3 幂集与笛卡尔积计数](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/04-集合论.md#套路-3幂集与笛卡尔积计数>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：`∅∈P({∅})`。（　）
+
+</div>
 
 **答案：√**
 
@@ -484,7 +552,11 @@ A. `(1,0)`　B. `(0,1)`　C. `(0,0)`　D. `(1,1)`
 
 **对应知识点**：[02-谓词逻辑 · 例4 自由变元与约束变元](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/02-谓词逻辑.md#例-4自由变元与约束变元>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：在谓词公式中，一个变元只能是自由变元和约束变元中的一种。（　）
+
+</div>
 
 **答案：×**
 
@@ -500,7 +572,11 @@ A. `(1,0)`　B. `(0,1)`　C. `(0,0)`　D. `(1,1)`
 
 **对应知识点**：[11-图论基础 · 6. 图的表示](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/11-图论基础.md#6-图的表示>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：图 `G` 的可达矩阵 `P(G)` 是刻画 `G` 中任意两个结点的可达关系。（　）
+
+</div>
 
 **答案：√**
 
@@ -516,7 +592,11 @@ A. `(1,0)`　B. `(0,1)`　C. `(0,0)`　D. `(1,1)`
 
 **对应知识点**：[05-二元关系 · 4. 基本定理](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/05-二元关系.md#4-基本定理>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：集合 `A` 上的任何一个等价关系都对应集合 `A` 的一个划分。（　）
+
+</div>
 
 **答案：√**
 
@@ -532,7 +612,11 @@ A. `(1,0)`　B. `(0,1)`　C. `(0,0)`　D. `(1,1)`
 
 **对应知识点**：[05-二元关系 · 4. 关系的闭包](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/05-二元关系.md#4-关系的闭包>)、[05-二元关系 · 六、易错点](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/05-二元关系.md#六易错点>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：`ts(R)=st(R)`。（　）
+
+</div>
 
 **答案：×**
 
@@ -554,7 +638,11 @@ A. `(1,0)`　B. `(0,1)`　C. `(0,0)`　D. `(1,1)`
 
 **对应知识点**：[13-树 · 4. 树的性质](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/13-树.md#4-树的性质>)、[13-树 · 2. 树的等价刻画](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/13-树.md#2-树的等价刻画必考>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：一棵无向树 `T` 中有 3 个 3 度结点、1 个 2 度结点，其余均为 1 度结点，则 `T` 共有 ______ 条边。
+
+</div>
 
 **答案：8**
 
@@ -576,7 +664,11 @@ A. `(1,0)`　B. `(0,1)`　C. `(0,0)`　D. `(1,1)`
 
 **对应知识点**：[02-谓词逻辑 · 二、关键公式](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/02-谓词逻辑.md#二关键公式>)、[02-谓词逻辑 · 4. 双重辖域](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/02-谓词逻辑.md#4-双重辖域>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：`∃xF(y,x)→∀yG(y)` 的前束范式为 ______。
+
+</div>
 
 **答案**：`∀x∀z(¬F(y,x)∨G(z))`，其中 `y` 为自由变元，`z` 是改名后的新变元。
 
@@ -607,7 +699,11 @@ A. `(1,0)`　B. `(0,1)`　C. `(0,0)`　D. `(1,1)`
 
 **对应知识点**：[11-图论基础 · 6. 图的表示](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/11-图论基础.md#6-图的表示>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：设 `D=<V,E>`，`V={v1,v2,v3,v4,v5}`，邻接矩阵
+
+</div>
 
 ```text
 1 1 0 0
@@ -647,7 +743,11 @@ A² =
 
 **对应知识点**：[04-集合论 · 套路3 幂集与笛卡尔积计数](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/04-集合论.md#套路-3幂集与笛卡尔积计数>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：`A={a,b}`，`B={b}`，则 `P(A)−P(B)=______`。
+
+</div>
 
 **答案**：`{{a},{a,b}}`
 
@@ -663,7 +763,11 @@ A² =
 
 **对应知识点**：[02-谓词逻辑 · 1. 个体词、谓词、量词](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/02-谓词逻辑.md#1-个体词谓词量词>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：`D={a,b}`，则 `∀x∃yQ(x,y)` 可消去量词为 ______。
+
+</div>
 
 **答案**：`(Q(a,a)∨Q(a,b))∧(Q(b,a)∨Q(b,b))`
 
@@ -681,7 +785,11 @@ A² =
 
 **对应知识点**：[08-容斥原理与鸽巢原理 · 4. 对立形式（补集）](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/08-容斥原理与鸽巢原理.md#4-对立形式补集>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：1 到 600 中不能同时被 6 和 8 整除的整数个数为 ______。
+
+</div>
 
 **答案：575**
 
@@ -703,7 +811,11 @@ A² =
 
 **对应知识点**：[13-树 · 1. Kruskal 算法（避圈法）](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/13-树.md#1-kruskal-算法避圈法>)、[13-树 · 2. Prim 算法（加点法）](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/13-树.md#2-prim-算法加点法>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：七个区之间的带权图如下，给出最优架设方案并计算总长度。
+
+</div>
 
 **答案**：最小生成树总权值 **21**，一组最优边为：
 
@@ -745,8 +857,12 @@ A² =
 
 **对应知识点**：[05-二元关系 · 3. 哈斯图画法](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/05-二元关系.md#3-哈斯图hasse-diagram画法>)、[05-二元关系 · 4. 特殊元素](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/05-二元关系.md#4-特殊元素>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：`(A,≤)` 中 `A={1,2,3,4,5,6,8,9,10,12}`，`≤` 为整除关系。  
 (1) 作哈斯图；(2) 求 `A` 的最大元、最小元、极大元、极小元；(3) 求 `S={2,4}` 的上界、下界、上确界、下确界。
+
+</div>
 
 **答案**：
 
@@ -806,7 +922,11 @@ A² =
 
 **对应知识点**：[01-命题逻辑 · 2. 主析取范式（DNF）](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/01-命题逻辑.md#2-主析取范式dnf>)、[01-命题逻辑 · 3. 主合取范式（CNF）](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/01-命题逻辑.md#3-主合取范式cnf>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：用等值演算法求 `(p∨q)→(r∨q)` 的主析取范式、主合取范式，并写出成假指派。
+
+</div>
 
 **答案**：
 
@@ -844,7 +964,11 @@ A² =
 
 **对应知识点**：[05-二元关系 · 4. 关系的闭包](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/05-二元关系.md#4-关系的闭包>)、[05-二元关系 · Warshall 算法说明](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/05-二元关系.md#4-关系的闭包>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：`A={a,b,c,d}`，`R={(a,b),(b,a),(b,c),(c,d)}`，计算 `r(R),s(R),t(R)`，其中 `t(R)` 要求用矩阵求解。
+
+</div>
 
 **答案**：
 
@@ -892,7 +1016,11 @@ d    0  0  0  0
 
 **对应知识点**：[12-欧拉图与哈密顿图 · 3. 求欧拉回路的算法](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/12-欧拉图与哈密顿图.md#3-求欧拉回路的算法>)、[11-图论基础 · 5. 割点与桥](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/11-图论基础.md#5-割点与桥>)。资料夹未单列“中国邮递员问题”，核心依赖欧拉回路与奇度点配对。
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：邮递员从邮局 `a` 出发并回到 `a`，要求经过每条街至少一次，设计最短投递线路。图中边权为：
+
+</div>
 
 ```text
 ab=2, af=3, bf=1, be=2, fe=4,
@@ -934,7 +1062,11 @@ a → b → c → d → e → c → e → b → e → f → b → f → a
 
 **对应知识点**：[16-离散概率 · 2. 期望与方差](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/16-离散概率.md#2-期望与方差必考>)。资料夹未单列哈夫曼算法；平均码长计算本质是数学期望。
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：8 个字母及频率为
+
+</div>
 
 ```text
 a:0.07, b:0.19, c:0.02, d:0.06,
@@ -994,7 +1126,11 @@ b(0.19)+g(0.21)=0.40
 
 **对应知识点**：[02-谓词逻辑 · 四、谓词逻辑推理](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/02-谓词逻辑.md#四谓词逻辑推理>)、[03-证明方法 · 1. 直接证明法](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/03-证明方法.md#1-直接证明法>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：符号化下列推理，并使用构造法证明：“三角函数都是周期函数，有些三角函数是连续函数，所以有些周期函数是连续函数”。
+
+</div>
 
 **符号化**：  
 设论域为函数：
@@ -1028,7 +1164,11 @@ b(0.19)+g(0.21)=0.40
 
 **对应知识点**：[08-容斥原理与鸽巢原理 · 4. 应用套路](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/08-容斥原理与鸽巢原理.md#4-应用套路>)、[08-容斥原理与鸽巢原理 · 例5 整数问题](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/08-容斥原理与鸽巢原理.md#例-5鸽巢原理整数问题>)
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：一位象棋大师用 3 周准备比赛，每天至少下一盘棋，每周最多 12 盘棋。证明：一定有连续的若干天正好下了 21 盘棋。
+
+</div>
 
 **证明**：  
 设第 `i` 天结束时累计下棋数为 `s_i`，并令 `s_0=0`。每天至少一盘，故
@@ -1067,7 +1207,11 @@ U = { s_i − 21 | s_i > 21 } ⊆ {1,2,...,15} ⊆ {1,2,...,20}
 
 **对应知识点**：资料夹暂无对应文件（群的定义与证明属于教材代数结构章节）；可参考 [00-复习总纲 · 文件索引](<file:///E:/study/Xerox.Tyrant/离散数学/期末复习/00-复习总纲与7天计划.md#四文件索引>)。
 
+<div style="border-left:4px solid #f59e0b;background:rgba(245,158,11,0.12);padding:10px 14px;margin:10px 0;border-radius:4px">
+
 **题目**：在整数集 `Z` 上定义 `a∘b=a+b−4`，证明 `<Z,∘>` 是一个群。
+
+</div>
 
 **证明**：
 

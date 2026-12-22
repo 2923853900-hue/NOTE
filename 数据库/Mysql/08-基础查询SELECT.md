@@ -92,7 +92,7 @@ WHERE student_id = 1;
 ERROR 1054 (42S22): Unknown column 'name' in 'field list'
 ```
 
-**正确写法**要去 `students` 表取姓名（用 JOIN，见 [12 多表连接](./12-多表连接JOIN.md)），或者暂时只查分数：
+**正确写法**要去 `students` 表取姓名（用 JOIN，见 [12 多表连接](12-多表连接JOIN.md)），或者暂时只查分数：
 
 ```sql
 SELECT

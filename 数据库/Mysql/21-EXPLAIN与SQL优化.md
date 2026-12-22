@@ -66,7 +66,7 @@ EXPLAIN SELECT * FROM students WHERE age = 20;
 |---|---|---|---|---|
 | 1 | ALL | NULL | NULL | 6 |
 
-> 注意：`scores.student_id` 因为建了外键，MySQL 会自动给它创建索引，所以 ① 大概率已经是 `ref`。这就是 [17 索引](./17-索引.md) 里加索引前后对比能成立的原因（那张示例表没有外键）。
+> 注意：`scores.student_id` 因为建了外键，MySQL 会自动给它创建索引，所以 ① 大概率已经是 `ref`。这就是 [17 索引](17-索引.md) 里加索引前后对比能成立的原因（那张示例表没有外键）。
 
 ## 4. 优化案例 1：避免 SELECT *
 

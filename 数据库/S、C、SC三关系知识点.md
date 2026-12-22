@@ -12,22 +12,25 @@ erDiagram
     S ||--o{ SC : "学生选课"
     C ||--o{ SC : "课程被选"
     S {
-        string S# PK "学号"
+        string S_No PK "学号"
         string SNAME "姓名"
         int AGE "年龄"
         string SEX "性别"
     }
     C {
-        string C# PK "课程号"
+        string C_No PK "课程号"
         string CNAME "课程名"
         string TEACHER "任课教师"
     }
     SC {
-        string S# PK,FK "学号"
-        string C# PK,FK "课程号"
+        string S_No PK,FK "学号"
+        string C_No PK,FK "课程号"
         int GRADE "成绩"
     }
 ```
+
+> [!note] 图中属性名说明
+> Mermaid 的 `erDiagram` 不允许属性名含 `#`（会报语法错误），所以图中把 `S#` 写作 `S_No`、`C#` 写作 `C_No`，二者含义完全相同，下文表格与表达式仍用教材写法 `S#` / `C#`。
 
 | 关系 | 含义 | 属性 | 主码 | 外码 |
 |------|------|------|------|------|
@@ -48,7 +51,7 @@ erDiagram
 flowchart LR
     A[学生 S<br/>实体] --> D[选课 SC<br/>m:n 联系单独成表]
     B[课程 C<br/>实体] --> D
-    D --> E[主码 = 两端主码组合<br/>(S#, C#)]
+    D --> E["主码 = 两端主码组合<br/>(S#, C#)"]
     D --> F[含联系自身属性<br/>GRADE]
 ```
 

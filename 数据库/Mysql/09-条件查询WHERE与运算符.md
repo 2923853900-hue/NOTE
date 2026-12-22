@@ -157,7 +157,7 @@ SELECT name, age FROM students WHERE NOT (age >= 21);
 2. **字符串必须加引号**：`WHERE name = 张三` 报 `Unknown column '张三'`。
 3. **`NULL` 的坑**：`WHERE score != 60` **查不出** NULL 分数的行；NULL 既不等于 60，也不“不等于”60。
 4. **`NOT IN` 遇到 NULL**：`WHERE city NOT IN ('北京', NULL)` 会返回空结果，因为 NULL 让整个判断变成未知。用 NOT IN 时先确认列表里没有 NULL。
-5. **`LIKE` 不用索引的情况**：`LIKE '%张'`（前面带 %）通常用不上普通索引，数据量大时慢，见 [17 索引](./17-索引.md)。
+5. **`LIKE` 不用索引的情况**：`LIKE '%张'`（前面带 %）通常用不上普通索引，数据量大时慢，见 [17 索引](17-索引.md)。
 
 ## 8. 小练习
 

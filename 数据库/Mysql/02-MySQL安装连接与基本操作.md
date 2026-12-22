@@ -22,7 +22,7 @@
 
 课程实验常用 phpStudy 一键启动 MySQL，优点是不用配环境变量。
 
-> MySQL 8.0 的默认身份验证插件是 `caching_sha2_password`，一些老客户端（比如旧版 Navicat）连不上。解决办法：升级客户端，或把用户认证方式改为 `mysql_native_password`（见 [19 用户与权限管理](./19-用户与权限管理.md)）。
+> MySQL 8.0 的默认身份验证插件是 `caching_sha2_password`，一些老客户端（比如旧版 Navicat）连不上。解决办法：升级客户端，或把用户认证方式改为 `mysql_native_password`（见 [19 用户与权限管理](19-用户与权限管理.md)）。
 
 ## 3. 命令行连接
 
